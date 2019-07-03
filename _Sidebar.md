@@ -3,4 +3,7 @@
 **Getting started**
 
 - [[Getting started]]
-- [[Advanced usage]]
+
+**Advanced usage**
+
+- [[Configuration]]
