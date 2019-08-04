@@ -9,3 +9,7 @@
 
 - [[配置]]
 - [[Configuration]]
+
+**Other**
+
+- [[FAQs]]
