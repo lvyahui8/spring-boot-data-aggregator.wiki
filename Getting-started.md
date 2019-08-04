@@ -1,5 +1,6 @@
-
 ## Get It
+
+[![Maven Central](https://maven-badges.herokuapp.com/maven-central/io.github.lvyahui8/spring-boot-data-aggregator-starter/badge.svg)](https://maven-badges.herokuapp.com/maven-central/io.github.lvyahui8/spring-boot-data-aggregator-starter)
 
 ### For Maven users
 
@@ -7,9 +8,10 @@
 <dependency>
   <groupId>io.github.lvyahui8</groupId>
   <artifactId>spring-boot-data-aggregator-starter</artifactId>
-  <version>1.0.3</version>
+  <version>${latestVersion}</version>
 </dependency>
 ```
+
 ## Configuration
 
 application.properties
