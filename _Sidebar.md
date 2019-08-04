@@ -8,3 +8,4 @@
 **Advanced usage**
 
 - [[Configuration]]
+- [[配置]]
